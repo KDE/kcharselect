@@ -1,100 +1,98 @@
 # translation of kcharselect.po to Uzbek
 # Abdurahmonov Nurali <mavnur@gmail.com>, 2006.
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2006.
-#
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kcharselect\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-04-21 00:49+0000\n"
-"PO-Revision-Date: 2006-01-14 23:10+0100\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"PO-Revision-Date: 2026-12-06 17:06+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.10.2\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Abdurahmonov Nurali"
+msgstr "Abdurahmonov Nurali, Mirzobek Idiyev"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "mavnur@gmail.com"
+msgstr "mavnur@gmail.com, idiyevmh@gmail.com"
 
 #: kcharselectdia.cc:127 kcharselectdia.cc:137
 #, kde-format
 msgid "&To Clipboard"
-msgstr "&Xotiraga olish"
+msgstr "&Almaşuv buferiga"
 
 #: kcharselectdia.cc:143
 #, kde-format
 msgid "To Clipboard &UTF-8"
-msgstr "&UTF-8 xotiraga olish"
+msgstr "&UTF-8 sifatida buferga"
 
 #: kcharselectdia.cc:146
 #, kde-format
 msgid "To Clipboard &HTML"
-msgstr "&HTML xotiraga olish"
+msgstr "&HTML sifatida buferga"
 
 #: kcharselectdia.cc:150
 #, kde-format
 msgid "&From Clipboard"
-msgstr "Xotiradan &qoʻyish"
+msgstr "Buferdan &oliş"
 
 #: kcharselectdia.cc:155
 #, kde-format
 msgid "From Clipboard UTF-8"
-msgstr "UTF-8 xotiradan qoʻyish"
+msgstr "UTF-8 buferdan oliş"
 
 #: kcharselectdia.cc:158
 #, kde-format
 msgid "From Clipboard HTML"
-msgstr "HTML xotiradan qoʻyish"
+msgstr "HTML buferdan oliş"
 
 #: kcharselectdia.cc:161
-#, fuzzy, kde-format
-#| msgid "&Flip"
+#, kde-format
 msgid "&Flip Text"
-msgstr "Tes&karisi"
+msgstr "Matnni &ağdariş"
 
 #: kcharselectdia.cc:164
 #, kde-format
 msgid "&Reverse Direction"
-msgstr ""
+msgstr "Yönalişni &teskari qiliş"
 
 #: kcharselectdia.cc:179
 #, kde-format
 msgid "&Window Color Scheme"
-msgstr ""
+msgstr "&Oyna rang sxemasi"
 
 #: kcharselectdia.cc:192
 #, kde-format
 msgid "Bookmarks"
-msgstr ""
+msgstr "Xatçöplar"
 
 #. i18n: ectx: Menu (edit)
 #: kcharselectui.rc:4
 #, kde-format
 msgid "&Edit"
-msgstr ""
+msgstr "&Tahrirlaş"
 
 #. i18n: ectx: Menu (settings)
 #: kcharselectui.rc:14
 #, kde-format
 msgid "&Settings"
-msgstr ""
+msgstr "&Sozlamalar"
 
 #. i18n: ectx: ToolBar (mainToolBar)
 #: kcharselectui.rc:20
 #, kde-format
 msgid "Main Toolbar"
-msgstr ""
+msgstr "Asosiy asboblar paneli"
 
 #: main.cc:31
 #, kde-format
@@ -104,103 +102,102 @@ msgstr "KCharSelect"
 #: main.cc:33
 #, kde-format
 msgid "KDE character selection utility"
-msgstr "KDE uchun harf tanlagich vosita"
+msgstr "KDE belgi tanlaş vositasi"
 
 #: main.cc:36
 #, kde-format
 msgid "A wrapper around the KCharSelect widget."
-msgstr ""
+msgstr "KCharSelect vidjeti uçun qobiq."
 
 #: main.cc:39
 #, kde-format
 msgid "Christoph Feck"
-msgstr ""
+msgstr "Christoph Feck"
 
 #: main.cc:39
 #, kde-format
 msgid "KF5 port and current maintainer"
-msgstr ""
+msgstr "KF5 porti va joriy taʼminotçi"
 
 #: main.cc:40 main.cc:43
 #, kde-format
 msgid "Daniel Laidig"
-msgstr ""
+msgstr "Daniel Laidig"
 
 #: main.cc:40
 #, kde-format
 msgid "Author and previous maintainer"
-msgstr ""
+msgstr "Muallif va oldingi taʼminotçi"
 
 #: main.cc:41
 #, kde-format
 msgid "Reginald Stadlbauer"
-msgstr ""
+msgstr "Reginald Stadlbauer"
 
 #: main.cc:41
 #, kde-format
 msgid "Author"
-msgstr ""
+msgstr "Muallif"
 
 #: main.cc:44
 #, kde-format
 msgid ""
 "New GUI, Unicode information, incremental search, and general improvements"
 msgstr ""
+"Yangi grafik interfeys, Unicode maʼlumotlari, bosqiçma-bosqiç qidiruv va "
+"umumiy yaxşilaşlar"
 
 #: main.cc:47
 #, kde-format
 msgid "Laurent Montel"
-msgstr ""
+msgstr "Laurent Montel"
 
 #: main.cc:47
 #, kde-format
 msgid "Porting help"
-msgstr ""
+msgstr "Port qilişda yordam"
 
 #: main.cc:48
 #, kde-format
 msgid "Constantin Berzan"
-msgstr ""
+msgstr "Constantin Berzan"
 
 #: main.cc:48
 #, kde-format
 msgid "Previous maintainer"
-msgstr ""
+msgstr "Oldingi taʼminotçi"
 
 #: main.cc:49
 #, kde-format
 msgid "Nadeem Hasan"
-msgstr ""
+msgstr "Nadeem Hasan"
 
 #: main.cc:49 main.cc:50
 #, kde-format
 msgid "GUI cleanup and fixes"
-msgstr "Grafik interfeys va xatolar ustida ishlar"
+msgstr "Grafik interfeysni tozalaş va tuzatişlar"
 
 #: main.cc:50
 #, kde-format
 msgid "Ryan Cumming"
-msgstr ""
+msgstr "Ryan Cumming"
 
 #: main.cc:51
 #, kde-format
 msgid "Benjamin C. Meyer"
-msgstr ""
+msgstr "Benjamin C. Meyer"
 
 #: main.cc:51
 #, kde-format
 msgid "XMLUI conversion"
-msgstr "XMLUI'ga aylantirish"
+msgstr "XMLUI ga ötkaziş"
 
 #: main.cc:52
 #, kde-format
 msgid "Bryce Nesbitt"
-msgstr ""
+msgstr "Bryce Nesbitt"
 
 #: main.cc:52
 #, kde-format
 msgid "RTL support"
-msgstr ""
-
-#~ msgid "&Alignment"
-#~ msgstr "&Tekislash"
+msgstr "RTL qöllab-quvvatlaşi"
